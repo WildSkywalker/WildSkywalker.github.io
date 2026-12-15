@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "cv_commit": "8561581a2ac38189e240be08d4b1df19e1e9d9b9",
-  "source_sha256": "1566a9eaca23bd7f04991eb49a6629ef652b00807fe2e82936ac3da6388c2855",
-  "generator_sha256": "86d625560bdefd0a7f62ca3dcf19b02ac4a8e0294d3f021ade8b4bd186365fea",
-  "html_sha256": "0c0d5c3f45bed9b2e3c8cd284898868fed012bb47c396042d0fe54d391007b1b",
-  "pdf_sha256": "8e922f146ce822f833e0608394421d65f58091f8b2e11c78a6181adb5cad47d9",
-  "publication_count": 6,
-  "highlight_count": 6
+  "cv_commit": "1780436dc23b796e98d4ab88b34849bdb7511d44",
+  "source_sha256": "b6db2c73574cae0a8fd8ea104d1bab62306b42fc1b5d10d07ea0c3b40863d330",
+  "generator_sha256": "8b7bf01185e8366995e49fcdbf3f453b96474c86840fcfcb8efa8dc0242b02aa",
+  "html_sha256": "8b8a718260b34976a98cdd5e1ed0b3283e632d6f7bb2dfd502db462d13d9d366",
+  "pdf_sha256": "821a474262a914736ebe27e24aa4d41d61c69f318d6e2eab2bda2ccea1b48ae2",
+  "publication_count": 5,
+  "highlight_count": 8
 }
