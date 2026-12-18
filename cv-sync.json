@@ -2,8 +2,8 @@
   "schema": 1,
   "cv_commit": "6f8ecf6f5f02dbdadda2a0df4082701242f47974",
   "source_sha256": "09c88024884dfa9387171294702f48473aea2113d1b9cfb0649bd3429a607979",
-  "generator_sha256": "2ba9ee2c5c076cd74b8de233102bbe7f99d99e8cd9ffe81952993fbeefb79ad7",
-  "html_sha256": "c2c9ca13e2685640889b143068388058a4e8c523b4ee7ad2e007dd6168248ea5",
+  "generator_sha256": "bc9092e67fb412a89a8f984bd6bf868f048598c71f50ec1dc6934bb82877db9d",
+  "html_sha256": "ca8643a829d32203eb97068ee4b01b56004febcc3899400943b23fc751a20849",
   "pdf_sha256": "c85b525b502b08be6a05b30e6515ec87c2bc71d92a0e4bd5ac2b726951a46766",
   "publication_count": 5,
   "highlight_count": 7
